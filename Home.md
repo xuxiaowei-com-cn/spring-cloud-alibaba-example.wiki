@@ -5,6 +5,6 @@
 ## 个人测试分支
 
 - `xuxiaowei/*`: 作者 CI 测试分支
-- `xuxiaowei/nacos-v2.4.x`: 测试 nacos-server `v2.4.1`, `v2.4.2`, `v2.4.3`
-- `xuxiaowei/nacos-v2.5.x`: 测试 nacos-server `v2.5.0`, `v2.5.1`, `v2.5.2`
-- `xuxiaowei/nacos-v3`: 测试 nacos-server `v3.0.0`, `v3.0.1`, `v3.0.2`, `v3.1.0`, `v3.1.1`, `v3.1.2`, `v3.2.0`, `v3.2.1`
+- `xuxiaowei/nacos-v2.4.x`: 测试 nacos-server `v2.4.1`, `v2.4.2`, `v2.4.3`, 见：https://github.com/apache/incubator-seata/issues/8096
+- `xuxiaowei/nacos-v2.5.x`: 测试 nacos-server `v2.5.0`, `v2.5.1`, `v2.5.2`, 见：https://github.com/apache/incubator-seata/issues/8096
+- `xuxiaowei/nacos-v3`: 测试 nacos-server `v3.0.0`, `v3.0.1`, `v3.0.2`, `v3.1.0`, `v3.1.1`, `v3.1.2`, `v3.2.0`, `v3.2.1`, 见：https://github.com/apache/incubator-seata/issues/8096
